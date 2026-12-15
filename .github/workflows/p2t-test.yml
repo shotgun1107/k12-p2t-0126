@@ -1,0 +1,8 @@
+name: p2t-test
+on: workflow_dispatch
+permissions: {}
+jobs:
+  noop:
+    runs-on: ubuntu-latest
+    steps:
+      - run: echo p2t-fixture
